@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental & Taxi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">Car Rental</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rentals">Rentals</a></li>
+            <li><a href="#sales">Sales</a></li>
+            <li><a href="#taxi">Taxi Booking</a></li>
+            <li><a href="#booking">Car Rental</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="hero" id="home">
+            <h1>Rent, Buy, or Ride with Us!</h1>
+            <p>Discover our premium selection of vehicles for rent, purchase, or book a taxi for your journey.</p>
+            <a href="#rentals" class="btn">Rent a Car</a>
+            <a href="#sales" class="btn">View Sales</a>
+            <a href="#taxi" class="btn">Book Taxi</a>
+        </div>
+
+        <section class="car-list" id="rentals">
+            <h2>Available Cars for Rent</h2>
+            <div class="filter-search">
+                <input type="text" id="rental-search" placeholder="Search cars...">
+                <select id="rental-type-filter">
+                    <option value="all">All Types</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Luxury">Luxury</option>
+                </select>
+                <select id="rental-price-filter">
+                    <option value="all">All Prices</option>
+                    <option value="low">Low ($0-$50/day)</option>
+                    <option value="medium">Medium ($51-$75/day)</option>
+                    <option value="high">High ($76+/day)</option>
+                </select>
+            </div>
+            <div class="car-container" id="car-container">
+                <!-- 40 Rental Cars -->
+                <div class="car-card" data-type="Sedan" data-price="50">
+                    <img src="https://via.placeholder.com/300x200?text=Toyota+Camry" alt="Toyota Camry" loading="lazy">
+                    <h3>Toyota Camry</h3>
+                    <p>$50/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="80">
+                    <img src="https://via.placeholder.com/300x200?text=BMW+7+Series" alt="BMW 7 Series" loading="lazy">
+                    <h3>BMW 7 Series</h3>
+                    <p>$80/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="100">
+                    <img src="https://via.placeholder.com/300x200?text=Mercedes+S-Class" alt="Mercedes S-Class" loading="lazy">
+                    <h3>Mercedes S-Class</h3>
+                    <p>$100/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="45">
+                    <img src="https://via.placeholder.com/300x200?text=Honda+Accord" alt="Honda Accord" loading="lazy">
+                    <h3>Honda Accord</h3>
+                    <p>$45/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="70">
+                    <img src="https://via.placeholder.com/300x200?text=Ford+Mustang" alt="Ford Mustang" loading="lazy">
+                    <h3>Ford Mustang</h3>
+                    <p>$70/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="55">
+                    <img src="https://via.placeholder.com/300x200?text=Toyota+RAV4" alt="Toyota RAV4" loading="lazy">
+                    <h3>Toyota RAV4</h3>
+                    <p>$55/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="75">
+                    <img src="https://via.placeholder.com/300x200?text=Audi+Q5" alt="Audi Q5" loading="lazy">
+                    <h3>Audi Q5</h3>
+                    <p>$75/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="50">
+                    <img src="https://via.placeholder.com/300x200?text=Hyundai+Tucson" alt="Hyundai Tucson" loading="lazy">
+                    <h3>Hyundai Tucson</h3>
+                    <p>$50/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="48">
+                    <img src="https://via.placeholder.com/300x200?text=Chevrolet+Malibu" alt="Chevrolet Malibu" loading="lazy">
+                    <h3>Chevrolet Malibu</h3>
+                    <p>$48/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="65">
+                    <img src="https://via.placeholder.com/300x200?text=Jeep+Wrangler" alt="Jeep Wrangler" loading="lazy">
+                    <h3>Jeep Wrangler</h3>
+                    <p>$65/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="46">
+                    <img src="https://via.placeholder.com/300x200?text=Nissan+Altima" alt="Nissan Altima" loading="lazy">
+                    <h3>Nissan Altima</h3>
+                    <p>$46/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="58">
+                    <img src="https://via.placeholder.com/300x200?text=Volkswagen+Tiguan" alt="Volkswagen Tiguan" loading="lazy">
+                    <h3>Volkswagen Tiguan</h3>
+                    <p>$58/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="85">
+                    <img src="https://via.placeholder.com/300x200?text=Lexus+RX" alt="Lexus RX" loading="lazy">
+                    <h3>Lexus RX</h3>
+                    <p>$85/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="47">
+                    <img src="https://via.placeholder.com/300x200?text=Kia+Optima" alt="Kia Optima" loading="lazy">
+                    <h3>Kia Optima</h3>
+                    <p>$47/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="60">
+                    <img src="https://via.placeholder.com/300x200?text=Subaru+Forester" alt="Subaru Forester" loading="lazy">
+                    <h3>Subaru Forester</h3>
+                    <p>$60/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="95">
+                    <img src="https://via.placeholder.com/300x200?text=Porsche+Cayenne" alt="Porsche Cayenne" loading="lazy">
+                    <h3>Porsche Cayenne</h3>
+                    <p>$95/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="52">
+                    <img src="https://via.placeholder.com/300x200?text=Mazda+CX-5" alt="Mazda CX-5" loading="lazy">
+                    <h3>Mazda CX-5</h3>
+                    <p>$52/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="54">
+                    <img src="https://via.placeholder.com/300x200?text=Chevrolet+Equinox" alt="Chevrolet Equinox" loading="lazy">
+                    <h3>Chevrolet Equinox</h3>
+                    <p>$54/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="44">
+                    <img src="https://via.placeholder.com/300x200?text=Nissan+Sentra" alt="Nissan Sentra" loading="lazy">
+                    <h3>Nissan Sentra</h3>
+                    <p>$44/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="78">
+                    <img src="https://via.placeholder.com/300x200?text=BMW+X3" alt="BMW X3" loading="lazy">
+                    <h3>BMW X3</h3>
+                    <p>$78/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="56">
+                    <img src="https://via.placeholder.com/300x200?text=Honda+CR-V" alt="Honda CR-V" loading="lazy">
+                    <h3>Honda CR-V</h3>
+                    <p>$56/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="72">
+                    <img src="https://via.placeholder.com/300x200?text=Lexus+IS" alt="Lexus IS" loading="lazy">
+                    <h3>Lexus IS</h3>
+                    <p>$72/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="43">
+                    <img src="https://via.placeholder.com/300x200?text=Toyota+Corolla" alt="Toyota Corolla" loading="lazy">
+                    <h3>Toyota Corolla</h3>
+                    <p>$43/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="53">
+                    <img src="https://via.placeholder.com/300x200?text=Ford+Escape" alt="Ford Escape" loading="lazy">
+                    <h3>Ford Escape</h3>
+                    <p>$53/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="90">
+                    <img src="https://via.placeholder.com/300x200?text=Mercedes+E-Class" alt="Mercedes E-Class" loading="lazy">
+                    <h3>Mercedes E-Class</h3>
+                    <p>$90/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="46">
+                    <img src="https://via.placeholder.com/300x200?text=Hyundai+Elantra" alt="Hyundai Elantra" loading="lazy">
+                    <h3>Hyundai Elantra</h3>
+                    <p>$46/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="68">
+                    <img src="https://via.placeholder.com/300x200?text=Jeep+Grand+Cherokee" alt="Jeep Grand Cherokee" loading="lazy">
+                    <h3>Jeep Grand Cherokee</h3>
+                    <p>$68/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="70">
+                    <img src="https://via.placeholder.com/300x200?text=Audi+A3" alt="Audi A3" loading="lazy">
+                    <h3>Audi A3</h3>
+                    <p>$70/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="62">
+                    <img src="https://via.placeholder.com/300x200?text=Kia+Sorento" alt="Kia Sorento" loading="lazy">
+                    <h3>Kia Sorento</h3>
+                    <p>$62/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="45">
+                    <img src="https://via.placeholder.com/300x200?text=Volkswagen+Jetta" alt="Volkswagen Jetta" loading="lazy">
+                    <h3>Volkswagen Jetta</h3>
+                    <p>$45/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="59">
+                    <img src="https://via.placeholder.com/300x200?text=Subaru+Outback" alt="Subaru Outback" loading="lazy">
+                    <h3>Subaru Outback</h3>
+                    <p>$59/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="120">
+                    <img src="https://via.placeholder.com/300x200?text=Porsche+911" alt="Porsche 911" loading="lazy">
+                    <h3>Porsche 911</h3>
+                    <p>$120/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="64">
+                    <img src="https://via.placeholder.com/300x200?text=Toyota+Highlander" alt="Toyota Highlander" loading="lazy">
+                    <h3>Toyota Highlander</h3>
+                    <p>$64/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="49">
+                    <img src="https://via.placeholder.com/300x200?text=Nissan+Maxima" alt="Nissan Maxima" loading="lazy">
+                    <h3>Nissan Maxima</h3>
+                    <p>$49/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="82">
+                    <img src="https://via.placeholder.com/300x200?text=BMW+5+Series" alt="BMW 5 Series" loading="lazy">
+                    <h3>BMW 5 Series</h3>
+                    <p>$82/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="42">
+                    <img src="https://via.placeholder.com/300x200?text=Honda+Civic" alt="Honda Civic" loading="lazy">
+                    <h3>Honda Civic</h3>
+                    <p>$42/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="57">
+                    <img src="https://via.placeholder.com/300x200?text=Ford+Edge" alt="Ford Edge" loading="lazy">
+                    <h3>Ford Edge</h3>
+                    <p>$57/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="74">
+                    <img src="https://via.placeholder.com/300x200?text=Lexus+ES" alt="Lexus ES" loading="lazy">
+                    <h3>Lexus ES</h3>
+                    <p>$74/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="61">
+                    <img src="https://via.placeholder.com/300x200?text=Hyundai+Santa+Fe" alt="Hyundai Santa Fe" loading="lazy">
+                    <h3>Hyundai Santa Fe</h3>
+                    <p>$61/day</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="47">
+                    <img src="https://via.placeholder.com/300x200?text=Chevrolet+Impala" alt="Chevrolet Impala" loading="lazy">
+                    <h3>Chevrolet Impala</h3>
+                    <p>$47/day</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="110">
+                    <img src="https://via.placeholder.com/300x200?text=Cadillac+Escalade" alt="Cadillac Escalade" loading="lazy">
+                    <h3>Cadillac Escalade</h3>
+                    <p>$110/day</p>
+                    <p>Type: Luxury</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="car-sales" id="sales">
+            <h2>Cars for Sale</h2>
+            <div class="filter-search">
+                <input type="text" id="sales-search" placeholder="Search cars...">
+                <select id="sales-type-filter">
+                    <option value="all">All Types</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Luxury">Luxury</option>
+                </select>
+                <select id="sales-price-filter">
+                    <option value="all">All Prices</option>
+                    <option value="low">Low ($0-$25,000)</option>
+                    <option value="medium">Medium ($25,001-$40,000)</option>
+                    <option value="high">High ($40,001+)</option>
+                </select>
+            </div>
+            <div class="car-container" id="sales-container">
+                <!-- 40 Sale Cars -->
+                <div class="car-card" data-type="Sedan" data-price="20000">
+                    <img src="https://via.placeholder.com/300x200?text=Honda+Civic" alt="Honda Civic" loading="lazy">
+                    <h3>Honda Civic</h3>
+                    <p>$20,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="35000">
+                    <img src="https://via.placeholder.com/300x200?text=Audi+A4" alt="Audi A4" loading="lazy">
+                    <h3>Audi A4</h3>
+                    <p>$35,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="45000">
+                    <img src="https://via.placeholder.com/300x200?text=Tesla+Model+3" alt="Tesla Model 3" loading="lazy">
+                    <h3>Tesla Model 3</h3>
+                    <p>$45,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="18500">
+                    <img src="https://via.placeholder.com/300x200?text=Toyota+Corolla" alt="Toyota Corolla" loading="lazy">
+                    <h3>Toyota Corolla</h3>
+                    <p>$18,500</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="50000">
+                    <img src="https://via.placeholder.com/300x200?text=BMW+X5" alt="BMW X5" loading="lazy">
+                    <h3>BMW X5</h3>
+                    <p>$50,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="40000">
+                    <img src="https://via.placeholder.com/300x200?text=Ford+Explorer" alt="Ford Explorer" loading="lazy">
+                    <h3>Ford Explorer</h3>
+                    <p>$40,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="42000">
+                    <img src="https://via.placeholder.com/300x200?text=Mercedes+C-Class" alt="Mercedes C-Class" loading="lazy">
+                    <h3>Mercedes C-Class</h3>
+                    <p>$42,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="30000">
+                    <img src="https://via.placeholder.com/300x200?text=Subaru+Outback" alt="Subaru Outback" loading="lazy">
+                    <h3>Subaru Outback</h3>
+                    <p>$30,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="38000">
+                    <img src="https://via.placeholder.com/300x200?text=Kia+Telluride" alt="Kia Telluride" loading="lazy">
+                    <h3>Kia Telluride</h3>
+                    <p>$38,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="90000">
+                    <img src="https://via.placeholder.com/300x200?text=Porsche+911" alt="Porsche 911" loading="lazy">
+                    <h3>Porsche 911</h3>
+                    <p>$90,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="28000">
+                    <img src="https://via.placeholder.com/300x200?text=Mazda+CX-5" alt="Mazda CX-5" loading="lazy">
+                    <h3>Mazda CX-5</h3>
+                    <p>$28,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="27000">
+                    <img src="https://via.placeholder.com/300x200?text=Nissan+Rogue" alt="Nissan Rogue" loading="lazy">
+                    <h3>Nissan Rogue</h3>
+                    <p>$27,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="24000">
+                    <img src="https://via.placeholder.com/300x200?text=Hyundai+Sonata" alt="Hyundai Sonata" loading="lazy">
+                    <h3>Hyundai Sonata</h3>
+                    <p>$24,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="39000">
+                    <img src="https://via.placeholder.com/300x200?text=Lexus+NX" alt="Lexus NX" loading="lazy">
+                    <h3>Lexus NX</h3>
+                    <p>$39,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="35000">
+                    <img src="https://via.placeholder.com/300x200?text=Chevrolet+Camaro" alt="Chevrolet Camaro" loading="lazy">
+                    <h3>Chevrolet Camaro</h3>
+                    <p>$35,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="23000">
+                    <img src="https://via.placeholder.com/300x200?text=Volkswagen+Passat" alt="Volkswagen Passat" loading="lazy">
+                    <h3>Volkswagen Passat</h3>
+                    <p>$23,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="32000">
+                    <img src="https://via.placeholder.com/300x200?text=Jeep+Cherokee" alt="Jeep Cherokee" loading="lazy">
+                    <h3>Jeep Cherokee</h3>
+                    <p>$32,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="41000">
+                    <img src="https://via.placeholder.com/300x200?text=BMW+3+Series" alt="BMW 3 Series" loading="lazy">
+                    <h3>BMW 3 Series</h3>
+                    <p>$41,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="37000">
+                    <img src="https://via.placeholder.com/300x200?text=Toyota+Highlander" alt="Toyota Highlander" loading="lazy">
+                    <h3>Toyota Highlander</h3>
+                    <p>$37,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="55000">
+                    <img src="https://via.placeholder.com/300x200?text=Mercedes+E-Class" alt="Mercedes E-Class" loading="lazy">
+                    <h3>Mercedes E-Class</h3>
+                    <p>$55,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="19000">
+                    <img src="https://via.placeholder.com/300x200?text=Kia+Forte" alt="Kia Forte" loading="lazy">
+                    <h3>Kia Forte</h3>
+                    <p>$19,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="25000">
+                    <img src="https://via.placeholder.com/300x200?text=Subaru+Legacy" alt="Subaru Legacy" loading="lazy">
+                    <h3>Subaru Legacy</h3>
+                    <p>$25,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="60000">
+                    <img src="https://via.placeholder.com/300x200?text=Audi+Q7" alt="Audi Q7" loading="lazy">
+                    <h3>Audi Q7</h3>
+                    <p>$60,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="38000">
+                    <img src="https://via.placeholder.com/300x200?text=Ford+Mustang" alt="Ford Mustang" loading="lazy">
+                    <h3>Ford Mustang</h3>
+                    <p>$38,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="30000">
+                    <img src="https://via.placeholder.com/300x200?text=Honda+CR-V" alt="Honda CR-V" loading="lazy">
+                    <h3>Honda CR-V</h3>
+                    <p>$30,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="34000">
+                    <img src="https://via.placeholder.com/300x200?text=Nissan+Maxima" alt="Nissan Maxima" loading="lazy">
+                    <h3>Nissan Maxima</h3>
+                    <p>$34,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="42000">
+                    <img src="https://via.placeholder.com/300x200?text=Lexus+ES" alt="Lexus ES" loading="lazy">
+                    <h3>Lexus ES</h3>
+                    <p>$42,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="33000">
+                    <img src="https://via.placeholder.com/300x200?text=Hyundai+Santa+Fe" alt="Hyundai Santa Fe" loading="lazy">
+                    <h3>Hyundai Santa Fe</h3>
+                    <p>$33,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="28000">
+                    <img src="https://via.placeholder.com/300x200?text=Chevrolet+Equinox" alt="Chevrolet Equinox" loading="lazy">
+                    <h3>Chevrolet Equinox</h3>
+                    <p>$28,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="36000">
+                    <img src="https://via.placeholder.com/300x200?text=Volkswagen+Atlas" alt="Volkswagen Atlas" loading="lazy">
+                    <h3>Volkswagen Atlas</h3>
+                    <p>$36,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="25000">
+                    <img src="https://via.placeholder.com/300x200?text=Toyota+Camry" alt="Toyota Camry" loading="lazy">
+                    <h3>Toyota Camry</h3>
+                    <p>$25,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="75000">
+                    <img src="https://via.placeholder.com/300x200?text=Porsche+Cayenne" alt="Porsche Cayenne" loading="lazy">
+                    <h3>Porsche Cayenne</h3>
+                    <p>$75,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="34000">
+                    <img src="https://via.placeholder.com/300x200?text=Kia+Sorento" alt="Kia Sorento" loading="lazy">
+                    <h3>Kia Sorento</h3>
+                    <p>$34,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="20000">
+                    <img src="https://via.placeholder.com/300x200?text=Nissan+Sentra" alt="Nissan Sentra" loading="lazy">
+                    <h3>Nissan Sentra</h3>
+                    <p>$20,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="50000">
+                    <img src="https://via.placeholder.com/300x200?text=BMW+5+Series" alt="BMW 5 Series" loading="lazy">
+                    <h3>BMW 5 Series</h3>
+                    <p>$50,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="32000">
+                    <img src="https://via.placeholder.com/300x200?text=Ford+Edge" alt="Ford Edge" loading="lazy">
+                    <h3>Ford Edge</h3>
+                    <p>$32,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="21000">
+                    <img src="https://via.placeholder.com/300x200?text=Hyundai+Elantra" alt="Hyundai Elantra" loading="lazy">
+                    <h3>Hyundai Elantra</h3>
+                    <p>$21,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="SUV" data-price="40000">
+                    <img src="https://via.placeholder.com/300x200?text=Jeep+Grand+Cherokee" alt="Jeep Grand Cherokee" loading="lazy">
+                    <h3>Jeep Grand Cherokee</h3>
+                    <p>$40,000</p>
+                    <p>Type: SUV</p>
+                </div>
+                <div class="car-card" data-type="Sedan" data-price="34000">
+                    <img src="https://via.placeholder.com/300x200?text=Audi+A3" alt="Audi A3" loading="lazy">
+                    <h3>Audi A3</h3>
+                    <p>$34,000</p>
+                    <p>Type: Sedan</p>
+                </div>
+                <div class="car-card" data-type="Luxury" data-price="80000">
+                    <img src="https://via.placeholder.com/300x200?text=Cadillac+Escalade" alt="Cadillac Escalade" loading="lazy">
+                    <h3>Cadillac Escalade</h3>
+                    <p>$80,000</p>
+                    <p>Type: Luxury</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="taxi-booking" id="taxi">
+            <h2>Book a Taxi</h2>
+            <form id="taxi-form">
+                <label for="pickup">Pickup Location:</label>
+                <input type="text" id="pickup" name="pickup" required>
+                <label for="dropoff">Drop-off Location:</label>
+                <input type="text" id="dropoff" name="dropoff" required>
+                <label for="taxi-date">Travel Date:</label>
+                <input type="date" id="taxi-date" name="taxi-date" required>
+                <label for="taxi-time">Travel Time:</label>
+                <input type="time" id="taxi-time" name="taxi-time" required>
+                <label for="passengers">Number of Passengers:</label>
+                <input type="number" id="passengers" name="passengers" min="1" required>
+                <button type="submit" class="btn">Submit Taxi Booking</button>
+            </form>
+            <div id="taxi-form-message"></div>
+        </section>
+
+        <section class="booking" id="booking">
+            <h2>Car Rental Booking</h2>
+            <form id="booking-form">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="car">Select Car:</label>
+                <select id="car" name="car" required>
+                    <option value="">Select a car</option>
+                    <option value="Toyota Camry - $50/day">Toyota Camry - $50/day</option>
+                    <option value="BMW 7 Series - $80/day">BMW 7 Series - $80/day</option>
+                    <option value="Mercedes S-Class - $100/day">Mercedes S-Class - $100/day</option>
+                    <option value="Honda Accord - $45/day">Honda Accord - $45/day</option>
+                    <option value="Ford Mustang - $70/day">Ford Mustang - $70/day</option>
+                    <option value="Toyota RAV4 - $55/day">Toyota RAV4 - $55/day</option>
+                    <option value="Audi Q5 - $75/day">Audi Q5 - $75/day</option>
+                    <option value="Hyundai Tucson - $50/day">Hyundai Tucson - $50/day</option>
+                    <option value="Chevrolet Malibu - $48/day">Chevrolet Malibu - $48/day</option>
+                    <option value="Jeep Wrangler - $65/day">Jeep Wrangler - $65/day</option>
+                    <option value="Nissan Altima - $46/day">Nissan Altima - $46/day</option>
+                    <option value="Volkswagen Tiguan - $58/day">Volkswagen Tiguan - $58/day</option>
+                    <option value="Lexus RX - $85/day">Lexus RX - $85/day</option>
+                    <option value="Kia Optima - $47/day">Kia Optima - $47/day</option>
+                    <option value="Subaru Forester - $60/day">Subaru Forester - $60/day</option>
+                    <option value="Porsche Cayenne - $95/day">Porsche Cayenne - $95/day</option>
+                    <option value="Mazda CX-5 - $52/day">Mazda CX-5 - $52/day</option>
+                    <option value="Chevrolet Equinox - $54/day">Chevrolet Equinox - $54/day</option>
+                    <option value="Nissan Sentra - $44/day">Nissan Sentra - $44/day</option>
+                    <option value="BMW X3 - $78/day">BMW X3 - $78/day</option>
+                    <option value="Honda CR-V - $56/day">Honda CR-V - $56/day</option>
+                    <option value="Lexus IS - $72/day">Lexus IS - $72/day</option>
+                    <option value="Toyota Corolla - $43/day">Toyota Corolla - $43/day</option>
+                    <option value="Ford Escape - $53/day">Ford Escape - $53/day</option>
+                    <option value="Mercedes E-Class - $90/day">Mercedes E-Class - $90/day</option>
+                    <option value="Hyundai Elantra - $46/day">Hyundai Elantra - $46/day</option>
+                    <option value="Jeep Grand Cherokee - $68/day">Jeep Grand Cherokee - $68/day</option>
+                    <option value="Audi A3 - $70/day">Audi A3 - $70/day</option>
+                    <option value="Kia Sorento - $62/day">Kia Sorento - $62/day</option>
+                    <option value="Volkswagen Jetta - $45/day">Volkswagen Jetta - $45/day</option>
+                    <option value="Subaru Outback - $59/day">Subaru Outback - $59/day</option>
+                    <option value="Porsche 911 - $120/day">Porsche 911 - $120/day</option>
+                    <option value="Toyota Highlander - $64/day">Toyota Highlander - $64/day</option>
+                    <option value="Nissan Maxima - $49/day">Nissan Maxima - $49/day</option>
+                    <option value="BMW 5 Series - $82/day">BMW 5 Series - $82/day</option>
+                    <option value="Honda Civic - $42/day">Honda Civic - $42/day</option>
+                    <option value="Ford Edge - $57/day">Ford Edge - $57/day</option>
+                    <option value="Lexus ES - $74/day">Lexus ES - $74/day</option>
+                    <option value="Hyundai Santa Fe - $61/day">Hyundai Santa Fe - $61/day</option>
+                    <option value="Chevrolet Impala - $47/day">Chevrolet Impala - $47/day</option>
+                    <option value="Cadillac Escalade - $110/day">Cadillac Escalade - $110/day</option>
+                </select>
+                <label for="date">Rental Date:</label>
+                <input type="date" id="date" name="date" required>
+                <label for="days">Rental Days:</label>
+                <input type="number" id="days" name="days" min="1" required>
+                <button type="submit" class="btn">Submit Rental Booking</button>
+            </form>
+            <div id="form-message"></div>
+        </section>
+
+        <footer id="contact">
+            <p>Contact Us: info@carrental.com | +1-800-123-4567</p>
+            <p>&copy; 2025 Car Rental & Taxi System. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="dist/scripts.js"></script>
+</body>
+</html>
